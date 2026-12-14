@@ -109,7 +109,7 @@ The original notebook's saved outputs show 2,068 San Francisco tourism objects, 
 
 ## Testing and limitations
 
-33 tests passed in the initial local development run. Tests cover weighted routes, parallel edges, missing/invalid lengths, unreachable nodes, time and opening constraints, repeated attractions, directed accessibility, zero-range normalization, airport mapping, bidirectional aggregation, disconnected centrality, deterministic fixtures and CLI output. GitHub Actions is configured for Python 3.10/3.12 on Linux and Windows; the workflow has not yet run on the remote repository.
+33 tests passed in both the initial development run and a local Windows Python 3.12 run. Tests cover weighted routes, parallel edges, missing/invalid lengths, unreachable nodes, time and opening constraints, repeated attractions, directed accessibility, zero-range normalization, airport mapping, bidirectional aggregation, disconnected centrality, deterministic fixtures and CLI output. GitHub Actions is configured for Python 3.10/3.12 on Linux and Windows; the initial push-triggered workflow [passed](https://github.com/Yuvaraaj-Shaan-Rajput/urban-network-analysis/actions/runs/49213708136).
 
 Live OSM downloads, GraphML loading against actual OSM graphs, real-city travel performance and cross-city score validity remain unverified. No actual transit timetable, road restrictions beyond the graph, pedestrian safety assessment, full opening-hours parsing, live traffic or optimal itinerary guarantee is supplied. This is an analytical prototype, not a navigation or urban-policy product.
 
