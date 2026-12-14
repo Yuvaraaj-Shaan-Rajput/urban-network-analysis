@@ -1,0 +1,119 @@
+{
+  "airports": [
+    {
+      "iata": "AAA",
+      "lat": 0.0,
+      "lon": 0.0
+    },
+    {
+      "iata": "BBB",
+      "lat": 0.0,
+      "lon": 1.0
+    },
+    {
+      "iata": "CCC",
+      "lat": 0.0,
+      "lon": 2.0
+    },
+    {
+      "iata": "DDD",
+      "lat": 0.0,
+      "lon": 3.0
+    },
+    {
+      "iata": "EEE",
+      "lat": 0.0,
+      "lon": 4.0
+    }
+  ],
+  "cities": [
+    {
+      "name": "City AAA",
+      "lat": 0.0,
+      "lon": 0.0
+    },
+    {
+      "name": "City BBB",
+      "lat": 0.0,
+      "lon": 1.0
+    },
+    {
+      "name": "City CCC",
+      "lat": 0.0,
+      "lon": 2.0
+    },
+    {
+      "name": "City DDD",
+      "lat": 0.0,
+      "lon": 3.0
+    },
+    {
+      "name": "City EEE",
+      "lat": 0.0,
+      "lon": 4.0
+    },
+    {
+      "name": "Satellite City",
+      "lat": 0.01,
+      "lon": 0.02
+    }
+  ],
+  "routes": [
+    {
+      "source": "AAA",
+      "destination": "BBB"
+    },
+    {
+      "source": "AAA",
+      "destination": "BBB"
+    },
+    {
+      "source": "AAA",
+      "destination": "BBB"
+    },
+    {
+      "source": "AAA",
+      "destination": "BBB"
+    },
+    {
+      "source": "BBB",
+      "destination": "CCC"
+    },
+    {
+      "source": "BBB",
+      "destination": "CCC"
+    },
+    {
+      "source": "BBB",
+      "destination": "CCC"
+    },
+    {
+      "source": "BBB",
+      "destination": "CCC"
+    },
+    {
+      "source": "AAA",
+      "destination": "CCC"
+    },
+    {
+      "source": "CCC",
+      "destination": "DDD"
+    },
+    {
+      "source": "CCC",
+      "destination": "DDD"
+    },
+    {
+      "source": "CCC",
+      "destination": "DDD"
+    },
+    {
+      "source": "DDD",
+      "destination": "EEE"
+    },
+    {
+      "source": "DDD",
+      "destination": "EEE"
+    }
+  ]
+}

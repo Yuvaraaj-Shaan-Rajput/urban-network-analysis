@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urban-network-analysis"
+version = "0.1.0"
+description = "Reproducible street routing, amenity accessibility and regional connectivity analysis"
+requires-python = ">=3.10"
+dependencies = ["networkx>=3,<4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+live = ["osmnx>=2,<3", "geopandas>=1,<2", "scipy>=1.11,<2"]
+
+[project.scripts]
+urban-network = "urban_network.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
